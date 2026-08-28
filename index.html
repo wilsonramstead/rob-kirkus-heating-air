@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- DEMO: remove noindex when site goes live -->
+<meta name="robots" content="noindex">
+<title>Rob Kirkus Heating &amp; Air | AC Repair &amp; System Replacement — Port Charlotte, FL</title>
+<meta name="description" content="Rob Kirkus Heating &amp; Air handles AC repairs, part replacements and full system changeouts in Port Charlotte, Punta Gorda and North Port. 5.0 stars from 15 Google reviews. Call (941) 625-6221.">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rob Kirkus Heating &amp; Air">
+<meta property="og:title" content="Rob Kirkus Heating &amp; Air | The AC Man People Call Back">
+<meta property="og:description" content="AC repair, part replacement and full system changeouts across Port Charlotte, Punta Gorda and North Port. 5.0 stars from 15 Google reviews.">
+<meta property="og:url" content="https://wilsoninnovations.net/rob-kirkus-heating-air/">
+<meta property="og:image" content="https://wilsoninnovations.net/rob-kirkus-heating-air/img/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rob Kirkus Heating &amp; Air | Port Charlotte, FL">
+<meta name="twitter:description" content="AC repair, part replacement and full system changeouts across Port Charlotte, Punta Gorda and North Port. 5.0 stars from 15 Google reviews.">
+<meta name="twitter:image" content="https://wilsoninnovations.net/rob-kirkus-heating-air/img/og-cover.jpg">
+<meta name="theme-color" content="#0C2A47">
+<link rel="canonical" href="https://wilsoninnovations.net/rob-kirkus-heating-air/">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dorsa&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+/* ================= TOKENS ================= */
+:root{
+  /* kirkus blue — deep petrol navy, cooler and darker than the coastal blues */
+  --k-950:#07182A;
+  --k-900:#0C2A47;
+  --k-800:#123A5F;
+  --k-700:#1A5185;
+  --k-600:#2470AE;
+  --k-500:#3E92CE;
+  --k-300:#9AC7E4;
+  --k-100:#DCEBF6;
+
+  /* warm amber — the accent, never coral */
+  --amber:#E8A317;
+  --amber-600:#C9820A;
+  --amber-300:#F7CD72;
+  --amber-50:#FDF4DF;
+
+  /* cool white surfaces */
+  --paper:#FFFFFF;
+  --mist:#F5F8FB;
+  --mist-2:#E9F0F7;
+
+  --ink:#10202E;
+  --ink-2:#2E4356;
+  --ink-3:#5D7183;
+  --line:rgba(16,32,46,.11);
+  --line-2:rgba(16,32,46,.18);
+
+  --sh-sm:0 1px 2px rgba(12,42,71,.06), 0 4px 14px rgba(12,42,71,.06);
+  --sh-md:0 2px 5px rgba(12,42,71,.08), 0 16px 38px rgba(12,42,71,.11);
+  --sh-lg:0 4px 8px rgba(12,42,71,.10), 0 30px 66px rgba(12,42,71,.18);
+  --sh-amber:0 3px 8px rgba(201,130,10,.24), 0 16px 32px rgba(201,130,10,.22);
+
+  --r-sm:9px; --r:14px; --r-lg:20px; --r-xl:28px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --pad:clamp(1.15rem,4.4vw,2.1rem);
+  --maxw:1170px;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  font-size:17px;
+  line-height:1.66;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+/* base image rule — height:auto is mandatory so width/height attrs never stretch a crop */
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+
+/* Dorsa is ultra-condensed and single-weight: it needs larger sizes and a touch of
+   positive tracking to stay legible. Card/sub headings stay on Inter. */
+h1,h2,.display{
+  font-family:'Dorsa','Inter',system-ui,sans-serif;
+  font-weight:400;
+  letter-spacing:.012em;
+  line-height:.92;
+  text-wrap:balance;
+  margin:0;
+}
+h3{font-family:'Inter',system-ui,sans-serif;font-weight:700;letter-spacing:-.012em;line-height:1.22;margin:0}
+
+.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:var(--pad)}
+
+/* ================= HEADER ================= */
+.site-header{
+  position:sticky; top:0; z-index:60;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:saturate(160%) blur(14px);
+  -webkit-backdrop-filter:saturate(160%) blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.hdr{display:flex;align-items:center;gap:.9rem;min-height:70px;padding-top:.55rem;padding-bottom:.55rem}
+.brand{display:flex;align-items:center;gap:.65rem;text-decoration:none;min-width:0;flex:1 1 auto}
+.brand-mark{
+  flex:0 0 auto;width:42px;height:42px;border-radius:12px;
+  background:linear-gradient(150deg,var(--k-700),var(--k-950));
+  display:grid;place-items:center;
+  box-shadow:0 3px 9px rgba(12,42,71,.3);
+  color:#fff;font-weight:800;font-size:.95rem;letter-spacing:.02em;
+  font-family:'Inter',sans-serif;
+}
+.brand-txt{min-width:0}
+/* brand stays on Inter — Dorsa's single 400 weight is too fine at header sizes */
+.brand-name{
+  display:block;
+  font-family:'Inter',sans-serif;font-weight:800;
+  font-size:1.05rem;line-height:1.16;letter-spacing:-.02em;
+  color:var(--k-900);
+  overflow-wrap:break-word;
+}
+.brand-sub{
+  display:block;white-space:nowrap;
+  font-size:.615rem;letter-spacing:.15em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:700;line-height:1.3;margin-top:.18rem;
+}
+.hdr-cta{
+  flex:0 0 auto;margin-left:auto;
+  display:inline-flex;align-items:center;gap:.5rem;
+  min-height:46px;padding:0 1.1rem;border-radius:var(--r-sm);
+  background:linear-gradient(150deg,var(--amber),var(--amber-600));
+  color:#2A1B02;text-decoration:none;font-weight:700;font-size:.95rem;
+  box-shadow:var(--sh-amber);
+  transition:transform .28s var(--ease), box-shadow .28s var(--ease);
+  white-space:nowrap;
+}
+.hdr-cta:hover{transform:translateY(-2px)}
+.hdr-cta svg{width:17px;height:17px;flex:0 0 auto}
+@media (max-width:600px){
+  .hdr-cta{width:48px;height:48px;min-height:48px;padding:0;justify-content:center;border-radius:12px}
+  .hdr-cta .lbl{display:none}
+  .hdr-cta svg{width:21px;height:21px}
+  .brand-name{font-size:.98rem}
+  .brand-sub{font-size:.575rem;letter-spacing:.12em}
+  .brand-mark{width:38px;height:38px;font-size:.86rem}
+}
+
+/* ================= BUTTONS ================= */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.6rem;
+  min-height:54px;padding:0 1.55rem;border-radius:var(--r-sm);
+  font-weight:700;font-size:1.02rem;text-decoration:none;
+  transition:transform .3s var(--ease), box-shadow .3s var(--ease), background-color .3s var(--ease), border-color .3s var(--ease);
+  position:relative;overflow:hidden;
+}
+.btn svg{width:19px;height:19px;flex:0 0 auto;transition:transform .3s var(--ease)}
+.btn:hover{transform:translateY(-2px)}
+.btn:hover svg{transform:translateX(3px)}
+.btn-primary{background:linear-gradient(150deg,var(--amber),var(--amber-600));color:#2A1B02;box-shadow:var(--sh-amber)}
+.btn-primary::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(115deg,transparent 32%,rgba(255,255,255,.5) 50%,transparent 68%);
+  transform:translateX(-130%);
+}
+.btn-primary:hover::after{transform:translateX(130%);transition:transform .78s var(--ease)}
+.btn-outline{background:var(--paper);color:var(--k-800);border:1.5px solid var(--line-2);box-shadow:var(--sh-sm)}
+.btn-outline:hover{border-color:var(--k-500)}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border:1.5px solid rgba(255,255,255,.42);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+
+/* ================= HERO (light split) ================= */
+.hero{
+  position:relative;
+  background:
+    radial-gradient(120% 100% at 88% 0%, var(--mist-2) 0%, transparent 62%),
+    linear-gradient(180deg,#fff 0%, var(--mist) 100%);
+  border-bottom:1px solid var(--line);
+  overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:64px 64px;
+  -webkit-mask-image:radial-gradient(90% 70% at 20% 20%,#000 0%,transparent 72%);
+  mask-image:radial-gradient(90% 70% at 20% 20%,#000 0%,transparent 72%);
+  opacity:.55;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.06fr .94fr;
+  gap:clamp(1.6rem,4vw,3.4rem);align-items:center;
+  min-height:clamp(560px,86vh,808px);
+  padding-block:clamp(2.6rem,6vh,4.2rem);
+}
+@media (max-width:940px){
+  .hero-inner{grid-template-columns:1fr;min-height:0;padding-block:clamp(2.2rem,6vw,3rem)}
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.62rem;
+  font-size:.695rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--k-700);margin:0 0 1rem;
+}
+.eyebrow::before{content:"";width:28px;height:2px;border-radius:2px;background:var(--amber-600);flex:0 0 auto}
+.eyebrow.light{color:var(--amber-300)}
+.eyebrow.light::before{background:var(--amber)}
+
+/* Dorsa is ultra-condensed: ch is tiny, so the measure is set wide (22ch) and the
+   size runs far larger than a normal display face to keep the headline to two lines */
+.hero h1{
+  font-size:clamp(4.4rem,9vw,6.4rem);
+  color:var(--k-950);
+  max-width:22ch;
+  margin:0 0 .95rem;
+}
+.hero h1 em{font-style:normal;color:var(--k-700);position:relative;white-space:nowrap}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.085em;border-radius:3px;
+  background:var(--amber);opacity:.85;
+}
+.hero-sub{font-size:clamp(1.02rem,2.1vw,1.15rem);line-height:1.66;color:var(--ink-2);max-width:35rem;margin:0 0 1.6rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.5rem}
+
+.trust-chip{
+  display:inline-flex;flex-wrap:wrap;align-items:center;
+  gap:.5rem clamp(.7rem,1.8vw,1.1rem);
+  padding:.8rem 1.1rem;border-radius:var(--r);
+  background:var(--paper);border:1px solid var(--line);
+  box-shadow:var(--sh-sm);
+}
+.chip-item{display:flex;align-items:center;gap:.42rem;font-size:.835rem;font-weight:700;color:var(--k-900);line-height:1.25}
+.chip-item .stars{color:var(--amber-600);letter-spacing:.06em;font-size:.9rem}
+.chip-item .muted{color:var(--ink-3);font-weight:500}
+.chip-sep{width:1px;height:19px;background:var(--line-2);flex:0 0 auto}
+@media (max-width:640px){.chip-sep{display:none}}
+
+.hero-media{position:relative}
+.hero-frame{
+  position:relative;border-radius:var(--r-xl);overflow:hidden;
+  box-shadow:var(--sh-lg);border:1px solid var(--line);
+  background:var(--mist-2);
+}
+.hero-frame img{width:100%;aspect-ratio:4/3.05;object-fit:cover;object-position:60% 55%}
+.hero-frame::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(200deg,rgba(7,24,42,.14) 0%,transparent 46%,rgba(7,24,42,.20) 100%);
+}
+.hero-badge{
+  position:absolute;left:clamp(-.4rem,-1vw,0rem);bottom:-1.15rem;z-index:3;
+  background:var(--k-950);color:#fff;
+  border-radius:var(--r);padding:.95rem 1.25rem;
+  box-shadow:var(--sh-lg);
+  display:flex;align-items:center;gap:.85rem;max-width:min(21rem,92%);
+}
+/* numerals stay on Inter — Dorsa's condensed digits are ambiguous at any size */
+.hero-badge .n{
+  font-family:'Inter',sans-serif;font-weight:800;font-size:2.35rem;line-height:.9;
+  color:var(--amber-300);letter-spacing:-.03em;flex:0 0 auto;
+}
+.hero-badge p{margin:0;font-size:.83rem;line-height:1.42;color:rgba(220,235,246,.9);font-weight:500}
+.hero-badge strong{color:#fff;font-weight:700}
+@media (max-width:940px){
+  .hero-media{margin-top:2.2rem}
+  .hero-badge{position:static;margin-top:.9rem;max-width:none}
+  .hero-frame img{aspect-ratio:16/11}
+}
+
+/* ================= SECTION SHELLS ================= */
+.sec{
+  padding-top:clamp(3.4rem,7.4vw,6rem);
+  padding-right:0;
+  padding-bottom:clamp(3.4rem,7.4vw,6rem);
+  padding-left:0;
+  position:relative;
+}
+.sec-mist{background:var(--mist);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-dark{background:linear-gradient(165deg,var(--k-900),var(--k-950));color:#fff}
+.sec h2{font-size:clamp(3.3rem,7.6vw,5.7rem);color:var(--k-950);margin:0 0 .7rem;line-height:.9}
+.sec-dark h2{color:#fff}
+.sec-head{max-width:44rem;margin-bottom:clamp(1.9rem,4.2vw,3rem)}
+.sec-head.center{margin-inline:auto;text-align:center}
+.sec-head.center .eyebrow{justify-content:center}
+.lede{font-size:clamp(1rem,1.9vw,1.09rem);color:var(--ink-2);margin:0;line-height:1.68;max-width:40rem}
+.sec-dark .lede{color:rgba(214,231,244,.86)}
+.sec-head.center .lede{margin-inline:auto}
+
+/* ================= PROOF BAND ================= */
+.proof-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3.4vw,3rem);align-items:start}
+@media (max-width:900px){.proof-grid{grid-template-columns:1fr}}
+.pull{
+  position:relative;
+  border-left:3px solid var(--amber);
+  padding-left:clamp(1.05rem,2.4vw,1.7rem);
+}
+.pull blockquote{margin:0;font-size:clamp(1.1rem,2.3vw,1.42rem);line-height:1.58;color:#fff;font-weight:500}
+.pull blockquote p{margin:0 0 .9rem}
+.pull blockquote p:last-child{margin-bottom:0}
+.pull .who{
+  margin-top:1.15rem;display:flex;align-items:center;gap:.7rem;
+  color:rgba(214,231,244,.78);font-size:.88rem;
+}
+.pull .who .av{
+  width:36px;height:36px;border-radius:50%;display:grid;place-items:center;flex:0 0 auto;
+  background:linear-gradient(150deg,var(--k-600),var(--k-800));color:#fff;font-weight:700;font-size:.88rem;
+}
+.pull .who b{color:#fff;font-weight:700;font-size:.93rem;display:block;line-height:1.2}
+.pf-list{display:grid;gap:.8rem}
+.pf{
+  background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.14);
+  border-radius:var(--r);padding:1.05rem 1.2rem;
+  transition:transform .35s var(--ease), background-color .35s var(--ease);
+}
+.pf:hover{transform:translateY(-3px);background:rgba(255,255,255,.09)}
+.pf h3{font-size:1.02rem;color:#fff;margin:0 0 .3rem}
+.pf p{margin:0;font-size:.92rem;line-height:1.6;color:rgba(214,231,244,.82)}
+
+/* ================= SERVICE ROWS ================= */
+.svc-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(1.6rem,4vw,3.4rem)}
+@media (max-width:820px){.svc-list{grid-template-columns:1fr}}
+.svc{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;
+  padding-top:1.5rem;padding-right:0;padding-bottom:1.5rem;padding-left:0;
+  border-bottom:1px solid var(--line);
+}
+.svc-n{
+  font-family:'Inter',sans-serif;font-weight:800;font-size:1.02rem;line-height:1.3;
+  color:var(--k-500);letter-spacing:.02em;padding-top:.18rem;
+  transition:color .35s var(--ease);
+}
+.svc:hover .svc-n{color:var(--amber-600)}
+.svc h3{font-size:1.16rem;color:var(--k-900);margin:0 0 .35rem}
+.svc p{margin:0;color:var(--ink-2);font-size:.95rem;line-height:1.62}
+
+/* ================= SECOND OPINION SPLIT ================= */
+.split{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+@media (max-width:900px){.split{grid-template-columns:1fr}}
+.photo-pair{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(.6rem,1.4vw,.95rem);align-items:stretch}
+.photo-pair figure{margin:0;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh-md);border:1px solid var(--line);background:var(--mist-2)}
+.photo-pair img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.photo-pair figure:hover img{transform:scale(1.045)}
+.photo-pair .tall img{aspect-ratio:3/4.1}
+.photo-pair .short{align-self:end}
+.photo-pair .short img{aspect-ratio:3/3.1}
+@media (max-width:560px){.photo-pair .tall img{aspect-ratio:3/3.4}.photo-pair .short img{aspect-ratio:3/3.4}}
+
+.case{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);
+  padding:clamp(1.3rem,2.8vw,1.85rem);box-shadow:var(--sh-sm);margin-top:1.5rem;
+}
+.case-h{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--amber-600);
+  margin-bottom:.7rem;
+}
+.case blockquote{margin:0;font-size:1rem;line-height:1.7;color:var(--ink-2)}
+.case .who{margin-top:.9rem;font-size:.85rem;color:var(--ink-3);font-weight:600}
+
+/* ================= PROPERTY LANE ================= */
+.lane{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.2vw,1.4rem)}
+@media (max-width:900px){.lane{grid-template-columns:1fr}}
+.lane-card{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);
+  padding:clamp(1.35rem,2.6vw,1.75rem);box-shadow:var(--sh-sm);
+  transition:transform .35s var(--ease), box-shadow .35s var(--ease), border-color .35s var(--ease);
+}
+.lane-card:hover{transform:translateY(-4px);box-shadow:var(--sh-md);border-color:var(--k-100)}
+.icon-chip{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;margin-bottom:.95rem;
+  background:linear-gradient(150deg,var(--k-600),var(--k-800));box-shadow:0 4px 12px rgba(18,58,95,.24);
+}
+.icon-chip.amber{background:linear-gradient(150deg,var(--amber),var(--amber-600));box-shadow:0 4px 12px rgba(201,130,10,.26)}
+.icon-chip svg{width:23px;height:23px;display:block}
+.lane-card h3{font-size:1.18rem;color:var(--k-900);margin:0 0 .45rem}
+.lane-card p{margin:0;color:var(--ink-2);font-size:.95rem;line-height:1.64}
+
+/* ================= REVIEWS — 2 COLUMN DESKTOP, NEVER 3 ================= */
+.rev-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1rem,2.2vw,1.5rem);align-items:start}
+@media (max-width:800px){.rev-grid{grid-template-columns:1fr}}
+.rev{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);
+  padding:clamp(1.4rem,2.8vw,1.95rem);box-shadow:var(--sh-sm);
+  transition:transform .35s var(--ease), box-shadow .35s var(--ease);
+}
+.rev:hover{transform:translateY(-3px);box-shadow:var(--sh-md)}
+.rev.feature{background:linear-gradient(155deg,var(--mist-2),var(--paper) 60%);border-color:var(--k-100)}
+.rev-stars{color:var(--amber-600);letter-spacing:.13em;font-size:1rem;margin-bottom:.7rem}
+.rev blockquote{margin:0;font-size:.98rem;line-height:1.72;color:var(--ink-2)}
+.rev.feature blockquote{font-size:clamp(1.02rem,2vw,1.16rem);color:var(--ink);font-weight:500;line-height:1.62}
+.rev blockquote p{margin:0 0 .85rem}
+.rev blockquote p:last-child{margin-bottom:0}
+.rev-by{margin-top:1.05rem;padding-top:.9rem;border-top:1px solid var(--line);display:flex;align-items:center;gap:.65rem}
+.rev-av{
+  width:36px;height:36px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  background:linear-gradient(150deg,var(--k-600),var(--k-800));color:#fff;font-weight:700;font-size:.88rem;
+}
+.rev-name{font-weight:700;font-size:.93rem;color:var(--k-900)}
+.rev-src{display:block;font-size:.775rem;color:var(--ink-3);line-height:1.3}
+.rev-agg{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.5rem 1.1rem;
+  margin-top:clamp(1.8rem,3.6vw,2.5rem);padding:1rem 1.5rem;
+  background:var(--k-950);color:#fff;border-radius:var(--r);
+  max-width:fit-content;margin-inline:auto;text-align:center;box-shadow:var(--sh-md);
+}
+.rev-agg .big{font-family:'Inter',sans-serif;font-weight:800;font-size:1.6rem;line-height:1;letter-spacing:-.03em;color:#fff}
+.rev-agg .stars{color:var(--amber-300);letter-spacing:.1em}
+.rev-agg span.t{font-size:.9rem;color:rgba(214,231,244,.86);font-weight:600}
+
+/* ================= AREA BAND ================= */
+.area{position:relative;overflow:hidden;background:var(--k-950);color:#fff;isolation:isolate}
+.area-media{position:absolute;inset:0;z-index:0}
+.area-media img{width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.area-media::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(100deg,rgba(7,24,42,.95) 0%,rgba(10,34,57,.90) 46%,rgba(7,24,42,.62) 100%);
+}
+.area .wrap{position:relative;z-index:2}
+.area-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,3.6vw,3rem);align-items:start}
+@media (max-width:880px){.area-grid{grid-template-columns:1fr}}
+.area h2{color:#fff}
+.area .lede{color:rgba(214,231,244,.88)}
+.town-list{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.4rem 0 0;padding:0;list-style:none}
+.town-list li{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.5rem 1rem;border-radius:var(--r-sm);
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+  font-size:.9rem;font-weight:600;color:#fff;
+}
+.town-list li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--amber);flex:0 0 auto}
+.area .note{margin-top:1.3rem;font-size:.93rem;color:rgba(214,231,244,.78);line-height:1.64;max-width:34rem}
+
+.reach{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--r-lg);padding:clamp(1.35rem,2.8vw,1.9rem);
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+}
+.reach h3{font-size:1.28rem;color:#fff;margin:0 0 .4rem}
+.reach .sub{font-size:.9rem;color:rgba(214,231,244,.78);margin:0 0 1.2rem;line-height:1.6}
+.reach-row{
+  display:flex;align-items:center;gap:.85rem;
+  padding-top:.85rem;padding-right:0;padding-bottom:.85rem;padding-left:0;
+  border-bottom:1px dashed rgba(255,255,255,.18);
+}
+.reach-row:last-of-type{border-bottom:0}
+.reach-row .rc{
+  width:38px;height:38px;border-radius:10px;flex:0 0 auto;display:grid;place-items:center;
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2);
+}
+.reach-row .rc svg{width:19px;height:19px}
+.reach-row b{display:block;font-size:.95rem;color:#fff;line-height:1.3}
+.reach-row span{display:block;font-size:.84rem;color:rgba(214,231,244,.74);line-height:1.45}
+.reach .btn{width:100%;margin-top:1.15rem}
+
+/* ================= CTA BAND ================= */
+.cta-band{
+  position:relative;overflow:hidden;text-align:center;
+  background:linear-gradient(160deg,var(--k-800),var(--k-950));color:#fff;
+  padding-top:clamp(3.4rem,7.2vw,5.6rem);
+  padding-right:0;
+  padding-bottom:clamp(3.4rem,7.2vw,5.6rem);
+  padding-left:0;
+}
+.cta-band::before{
+  content:"";position:absolute;pointer-events:none;
+  width:min(820px,124vw);aspect-ratio:1;border-radius:50%;
+  left:50%;top:-52%;transform:translateX(-50%);
+  background:radial-gradient(circle,rgba(232,163,23,.24),transparent 64%);
+  filter:blur(14px);
+}
+.cta-band .wrap{position:relative;z-index:1}
+.cta-band h2{color:#fff;font-size:clamp(3.4rem,8vw,6.1rem);margin:0 auto .8rem;max-width:16ch}
+.cta-band p{color:rgba(214,231,244,.88);max-width:36rem;margin:0 auto 1.9rem;font-size:1.04rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center}
+.cta-phone{
+  display:block;margin-top:1.7rem;
+  font-family:'Dorsa','Inter',sans-serif;font-weight:400;
+  font-size:clamp(3rem,8vw,4.6rem);line-height:.85;letter-spacing:.02em;
+  color:#fff;text-decoration:none;transition:color .3s var(--ease);
+}
+.cta-phone:hover{color:var(--amber-300)}
+
+/* ================= FOOTER ================= */
+.site-footer{
+  background:var(--k-950);color:rgba(214,231,244,.72);font-size:.92rem;
+  padding-top:clamp(2.6rem,5vw,3.6rem);padding-right:0;padding-bottom:2rem;padding-left:0;
+}
+.foot-top{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:clamp(1.6rem,3.4vw,2.6rem);padding-bottom:2.1rem;border-bottom:1px solid rgba(255,255,255,.13)}
+@media (max-width:780px){.foot-top{grid-template-columns:1fr 1fr}.foot-brand{grid-column:1 / -1}}
+@media (max-width:460px){.foot-top{grid-template-columns:1fr}}
+.foot-brand .brand-name{color:#fff;font-size:1.42rem;line-height:1.22}
+.foot-brand p{margin:.8rem 0 0;line-height:1.62;max-width:26rem}
+.foot-h{font-weight:700;color:#fff;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;margin:0 0 .85rem}
+.foot-list{list-style:none;margin:0;padding:0}
+.foot-list li{margin-bottom:.5rem;line-height:1.5}
+.foot-list a{color:rgba(214,231,244,.82);text-decoration:none;transition:color .25s var(--ease)}
+.foot-list a:hover{color:var(--amber-300)}
+.foot-bottom{padding-top:1.6rem;display:flex;flex-wrap:wrap;gap:.7rem 1.5rem;align-items:center;justify-content:space-between;font-size:.83rem;color:rgba(214,231,244,.58)}
+.credit a{color:rgba(214,231,244,.82);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.26)}
+.credit a:hover{color:var(--amber-300)}
+
+/* ================= REVEALS (JS-GATED) ================= */
+.js .reveal{opacity:0;transform:translateY(26px) scale(.975);filter:blur(7px);
+  transition:opacity .8s var(--ease), transform .8s var(--ease), filter .8s var(--ease)}
+.js .reveal.in{opacity:1;transform:none;filter:none}
+.js .reveal.d1{transition-delay:.1s}
+.js .reveal.d2{transition-delay:.2s}
+.js .reveal.d3{transition-delay:.3s}
+.js .hero-frame img{animation:kb 24s var(--ease) forwards}
+@keyframes kb{from{transform:scale(1.09)}to{transform:scale(1.01)}}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+  .js .reveal{opacity:1;transform:none;filter:none}
+  .js .hero-frame img{animation:none}
+}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap hdr">
+    <a class="brand" href="#top" aria-label="Rob Kirkus Heating and Air home">
+      <span class="brand-mark" aria-hidden="true">RK</span>
+      <span class="brand-txt">
+        <span class="brand-name">Rob Kirkus Heating &amp; Air</span>
+        <span class="brand-sub">Port Charlotte, FL</span>
+      </span>
+    </a>
+    <a class="hdr-cta" href="tel:+19416256221" aria-label="Call Rob Kirkus Heating and Air at (941) 625-6221">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+      <span class="lbl">(941) 625-6221</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-col">
+        <p class="eyebrow">Port Charlotte &middot; Punta Gorda &middot; North Port</p>
+        <h1>The AC man people <em>call back</em>.</h1>
+        <p class="hero-sub">Rob Kirkus runs the company that carries his name &mdash; repairs, part replacements and full system changeouts across Charlotte County. One customer, a contractor who flips houses, has put him on 15 jobs or more.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="tel:+19416256221">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+            Call (941) 625-6221
+          </a>
+          <a class="btn btn-outline" href="sms:+19416256221">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.3 9.3 0 0 1-3.7-.7L3 21l1.9-4.9A8.3 8.3 0 0 1 12 3.1a8.4 8.4 0 0 1 9 8.4Z"/></svg>
+            Text the problem
+          </a>
+        </div>
+        <div class="trust-chip">
+          <span class="chip-item"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 5.0 <span class="muted">from 15 Google reviews</span></span>
+          <span class="chip-sep" aria-hidden="true"></span>
+          <span class="chip-item">Repairs &amp; installs</span>
+          <span class="chip-sep" aria-hidden="true"></span>
+          <span class="chip-item">Owner-run</span>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <div class="hero-frame">
+          <img src="img/hero-driveway-condensers.jpg" alt="Condensing units lined up along the side wall of a single-story home with palm trees over the driveway" fetchpriority="high" width="1800" height="1200">
+        </div>
+        <div class="hero-badge">
+          <span class="n" aria-hidden="true">15</span>
+          <p><strong>jobs or more</strong> from one repeat customer &mdash; a contractor who flips houses.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROOF ============ -->
+  <section class="sec sec-dark" id="proof">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow light">The record</p>
+        <h2>Fifteen jobs, one phone number</h2>
+        <p class="lede">Anybody can win a first call. The people who buy HVAC work for a living &mdash; contractors, flippers, the ones paying for a lot of systems &mdash; keep a short list. Rob is on one of them.</p>
+      </div>
+
+      <div class="proof-grid">
+        <div class="pull reveal">
+          <blockquote><p>Rob does great service work and unit replacements. I&rsquo;ve used Rob for a total of 15 jobs or more and he is always honest and upfront I can&rsquo;t tell you how much money he saved me just from small repairs that other companies told me full replacements were needed. As a contractor and someone that flips houses he is a godsend.</p></blockquote>
+          <div class="who">
+            <span class="av" aria-hidden="true">M</span>
+            <span>
+              <b>Michael</b>
+              Google review
+            </span>
+          </div>
+        </div>
+
+        <div class="pf-list">
+          <div class="pf reveal d1">
+            <h3>Repairs before replacements</h3>
+            <p>&ldquo;Small repairs that other companies told me full replacements were needed.&rdquo; The cheapest fix that actually holds gets quoted first.</p>
+          </div>
+          <div class="pf reveal d2">
+            <h3>No selling you what you don&rsquo;t need</h3>
+            <p>&ldquo;No selling you things you don&rsquo;t need, just good honest work ethic and treating customers like they are family.&rdquo;</p>
+          </div>
+          <div class="pf reveal d3">
+            <h3>Two years of repeat calls</h3>
+            <p>&ldquo;For the past two years we have called Rob multiple times for HVAC services. He takes excellent care of us, quickly.&rdquo;</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="sec" id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Service &middot; Repair &middot; Replacement</p>
+        <h2>What Rob handles</h2>
+        <p class="lede">Service work and unit replacements for Charlotte County homes &mdash; the breakdown, the failed part, the aging system that finally has to go, and the odd job nobody else wants to figure out.</p>
+      </div>
+
+      <div class="svc-list">
+        <article class="svc reveal">
+          <div class="svc-n" aria-hidden="true">01</div>
+          <div>
+            <h3>AC repair &amp; diagnostics</h3>
+            <p>The system is running warm, short-cycling or dead. Rob finds what actually failed and tells you what it takes to fix it &mdash; upfront, before the work starts.</p>
+          </div>
+        </article>
+        <article class="svc reveal d1">
+          <div class="svc-n" aria-hidden="true">02</div>
+          <div>
+            <h3>Second opinion on a replacement quote</h3>
+            <p>Told you need a whole new system? Get a second set of eyes on it first. Customers write about small repairs saving them a full replacement they were already quoted.</p>
+          </div>
+        </article>
+        <article class="svc reveal">
+          <div class="svc-n" aria-hidden="true">03</div>
+          <div>
+            <h3>Full system replacement</h3>
+            <p>When a system really is done, it gets changed out for a new energy efficient one &mdash; including 25-year-old units that have been limping through Florida summers.</p>
+          </div>
+        </article>
+        <article class="svc reveal d1">
+          <div class="svc-n" aria-hidden="true">04</div>
+          <div>
+            <h3>Parts, motors &amp; hard-to-find pieces</h3>
+            <p>&ldquo;He problem solves around unusual parts needs and situations.&rdquo; Older equipment and awkward setups do not get written off as unfixable.</p>
+          </div>
+        </article>
+        <article class="svc reveal">
+          <div class="svc-n" aria-hidden="true">05</div>
+          <div>
+            <h3>Rentals, flips &amp; multiple properties</h3>
+            <p>One number for every address you are responsible for. Rob already runs that way for a contractor who flips houses &mdash; 15 jobs and counting.</p>
+          </div>
+        </article>
+        <article class="svc reveal d1">
+          <div class="svc-n" aria-hidden="true">06</div>
+          <div>
+            <h3>Ongoing service for regulars</h3>
+            <p>Customers call him back for years rather than shopping the job out again &mdash; the same crew, the same number, and a history with your equipment.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SECOND OPINION ============ -->
+  <section class="sec sec-mist" id="second-opinion">
+    <div class="wrap">
+      <div class="split">
+        <div class="photo-pair reveal">
+          <figure class="tall">
+            <img src="img/condenser-wall-mount.jpg" alt="Outdoor condensing unit mounted on a bracket against a house wall under a clear blue sky with palms behind" loading="lazy" width="1100" height="1450">
+          </figure>
+          <figure class="short">
+            <img src="img/condenser-yard.jpg" alt="Older outdoor condensing unit sitting in a yard surrounded by overgrown ground cover" loading="lazy" width="1300" height="975">
+          </figure>
+        </div>
+
+        <div class="reveal d1">
+          <p class="eyebrow">Before you sign for a new system</p>
+          <h2>Get a second opinion</h2>
+          <p class="lede">A replacement quote is the most expensive sentence in this trade. It is worth one more visit before you accept it &mdash; especially when the first company is also asking you to wait weeks for the privilege.</p>
+
+          <div class="case">
+            <div class="case-h">What that looked like</div>
+            <blockquote>&ldquo;Our 6-year-old air conditioning was acting up. The people who installed were talking about major expenses and a 2-week delay. Rob has a great reputation in our community so we contacted him. He charged 1/3 of what the other company wanted, did a quick temporary fix and had it fully repaired in a week.&rdquo;</blockquote>
+            <div class="who">Ed C. &middot; Google review</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROPERTY LANE ============ -->
+  <section class="sec" id="properties">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <p class="eyebrow">Landlords, flippers &amp; property managers</p>
+        <h2>Built for repeat work</h2>
+        <p class="lede">If you are responsible for more than one air conditioner, you are not looking for a salesman. You are looking for one number that answers and one person who remembers the equipment.</p>
+      </div>
+
+      <div class="lane">
+        <div class="lane-card reveal">
+          <div class="icon-chip amber" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5V9.6L12 3.2l8.5 6.4v10.9"/><path d="M3.5 20.5h17"/><path d="M9.4 20.5v-5.4h5.2v5.4"/></svg>
+          </div>
+          <h3>Fifteen jobs deep</h3>
+          <p>A contractor who flips houses has used Rob for 15 jobs or more &mdash; the clearest signal a trade can get that the work holds up and the invoices are fair.</p>
+        </div>
+        <div class="lane-card reveal d1">
+          <div class="icon-chip" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10.5" width="16" height="10.5" rx="2.2"/><path d="M8 10.5V7.4a4 4 0 0 1 8 0v3.1"/><circle cx="12" cy="15.6" r="1.4"/></svg>
+          </div>
+          <h3>Trusted in an empty house</h3>
+          <p>&ldquo;We trust him yo be in our home when we aren&rsquo;t there.&rdquo; Snowbird properties, tenant turnovers and vacant listings all get worked the same way.</p>
+        </div>
+        <div class="lane-card reveal d2">
+          <div class="icon-chip" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 13.5A8.5 8.5 0 1 1 12 3.5"/><path d="M12 8.1v4.4l3 1.8"/><path d="M17.4 3.1 21 4l-.9 3.5"/></svg>
+          </div>
+          <h3>Fixed fast, not scheduled out</h3>
+          <p>A unit down between tenants costs money every day. Reviews describe quick turnarounds and temporary fixes to keep a house cool while a real repair gets done.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="sec sec-mist" id="reviews">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <p class="eyebrow">Google reviews</p>
+        <h2>What Charlotte County says</h2>
+        <p class="lede">Every review below is quoted word for word from the Google Business Profile for Rob Kirkus Heating &amp; Air.</p>
+      </div>
+
+      <div class="rev-grid">
+        <article class="rev feature reveal">
+          <div class="rev-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote><p>Rob and his crew are the very best! Honest, prompt and very reasonable. No selling you things you don&rsquo;t need, just good honest work ethic and treating customers like they are family. I would highly recommend them to anyone looking for a good AC contractor.</p></blockquote>
+          <div class="rev-by">
+            <span class="rev-av" aria-hidden="true">S</span>
+            <span>
+              <span class="rev-name">Susan K.</span>
+              <span class="rev-src">Google review</span>
+            </span>
+          </div>
+        </article>
+
+        <article class="rev reveal d1">
+          <div class="rev-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote><p>Rob and his crew came out and replaced our old 25 year old a/c system with a brand new energy efficient system. Excellent service and price and my wife is super happy! Can&rsquo;t recommend his business highly enough as they are very dependable, honest and with prompt efficient service! 5/5 Stars!</p></blockquote>
+          <div class="rev-by">
+            <span class="rev-av" aria-hidden="true">K</span>
+            <span>
+              <span class="rev-name">Ken T.</span>
+              <span class="rev-src">Google review</span>
+            </span>
+          </div>
+        </article>
+
+        <article class="rev reveal">
+          <div class="rev-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote><p>For the past two years we have called Rob multiple times for HVAC services. He takes excellent care of us, quickly, and his prices are reasonable. A heck of a great guy. We trust him yo be in our home when we aren&rsquo;t there. He problem solves around unusual parts needs and situations. Can&rsquo;t say enough good about him.</p></blockquote>
+          <div class="rev-by">
+            <span class="rev-av" aria-hidden="true">K</span>
+            <span>
+              <span class="rev-name">Kathie L.</span>
+              <span class="rev-src">Google review</span>
+            </span>
+          </div>
+        </article>
+
+        <article class="rev reveal d1">
+          <div class="rev-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote><p>Our 6-year-old air conditioning was acting up. The people who installed were talking about major expenses and a 2-week delay. Rob has a great reputation in our community so we contacted him. He charged 1/3 of what the other company wanted, did a quick temporary fix and had it fully repaired in a week. Very Happ.</p></blockquote>
+          <div class="rev-by">
+            <span class="rev-av" aria-hidden="true">E</span>
+            <span>
+              <span class="rev-name">Ed C.</span>
+              <span class="rev-src">Google review</span>
+            </span>
+          </div>
+        </article>
+      </div>
+
+      <div class="rev-agg reveal">
+        <span class="big">5.0</span>
+        <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <span class="t">15 Google reviews for Rob Kirkus Heating &amp; Air</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AREA ============ -->
+  <section class="sec area" id="area">
+    <div class="area-media" aria-hidden="true">
+      <img src="img/neighborhood-palms.jpg" alt="" loading="lazy" width="1800" height="1000">
+    </div>
+    <div class="wrap">
+      <div class="area-grid">
+        <div class="reveal">
+          <p class="eyebrow light">Service area</p>
+          <h2>Out of Port Charlotte</h2>
+          <p class="lede">Rob works out of Port Charlotte and comes to the equipment &mdash; houses, rentals and properties across the county. If you are close by and your town is not on the list, it is still worth the call.</p>
+          <ul class="town-list">
+            <li>Port Charlotte</li>
+            <li>Punta Gorda</li>
+            <li>North Port</li>
+          </ul>
+          <p class="note">There is no showroom and no call center queue &mdash; the work happens at your unit, and the phone is how it starts.</p>
+        </div>
+
+        <div class="reach reveal d1">
+          <h3>Reaching Rob</h3>
+          <p class="sub">Calling is the fastest way in. Describe what the system is doing, or send a text with a photo of the unit and its data plate.</p>
+          <div class="reach-row">
+            <span class="rc" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+            </span>
+            <span><b>(941) 625-6221</b><span>Call the number on the truck</span></span>
+          </div>
+          <div class="reach-row">
+            <span class="rc" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.3 9.3 0 0 1-3.7-.7L3 21l1.9-4.9A8.3 8.3 0 0 1 12 3.1a8.4 8.4 0 0 1 9 8.4Z"/></svg>
+            </span>
+            <span><b>Text a photo</b><span>The model and serial plate speeds up the answer</span></span>
+          </div>
+          <div class="reach-row">
+            <span class="rc" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10.5c0 5.4-8 11.3-8 11.3S4 15.9 4 10.5a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10.3" r="2.7"/></svg>
+            </span>
+            <span><b>Port Charlotte based</b><span>Covering Punta Gorda and North Port</span></span>
+          </div>
+          <a class="btn btn-primary" href="tel:+19416256221">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+            Call Rob now
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="cta-band" id="contact">
+    <div class="wrap">
+      <h2>Tell Rob what it is doing</h2>
+      <p>Warm air, a system that will not start, or a quote from somebody else you are not sure about. One call gets a straight answer from the man whose name is on the company.</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="tel:+19416256221">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+          Call now
+        </a>
+        <a class="btn btn-ghost" href="sms:+19416256221">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.3 9.3 0 0 1-3.7-.7L3 21l1.9-4.9A8.3 8.3 0 0 1 12 3.1a8.4 8.4 0 0 1 9 8.4Z"/></svg>
+          Send a text
+        </a>
+      </div>
+      <a class="cta-phone" href="tel:+19416256221">(941) 625-6221</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="brand-name">Rob Kirkus Heating &amp; Air</div>
+        <p>Air conditioning repair, part replacement and full system changeouts for Port Charlotte, Punta Gorda and North Port, Florida.</p>
+      </div>
+      <div>
+        <h4 class="foot-h">Contact</h4>
+        <ul class="foot-list">
+          <li><a href="tel:+19416256221">(941) 625-6221</a></li>
+          <li><a href="sms:+19416256221">Send a text</a></li>
+          <li>Port Charlotte, Florida</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="foot-h">Services</h4>
+        <ul class="foot-list">
+          <li><a href="#services">AC repair &amp; diagnostics</a></li>
+          <li><a href="#second-opinion">Second opinions</a></li>
+          <li><a href="#services">System replacement</a></li>
+          <li><a href="#properties">Rentals &amp; flips</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; Rob Kirkus Heating &amp; Air &middot; Port Charlotte, FL</span>
+      <span class="credit">Website by <a href="https://wilsoninnovations.net" target="_blank" rel="noopener">Wilson Innovations</a></span>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"HVACBusiness",
+  "name":"Rob Kirkus Heating & Air",
+  "url":"https://wilsoninnovations.net/rob-kirkus-heating-air/",
+  "image":"https://wilsoninnovations.net/rob-kirkus-heating-air/img/og-cover.jpg",
+  "telephone":"+1-941-625-6221",
+  "founder":{"@type":"Person","name":"Rob Kirkus"},
+  "description":"Air conditioning repair, part replacement and full system replacement serving Port Charlotte, Punta Gorda and North Port, Florida.",
+  "address":{
+    "@type":"PostalAddress",
+    "addressLocality":"Port Charlotte",
+    "addressRegion":"FL",
+    "addressCountry":"US"
+  },
+  "areaServed":[
+    {"@type":"City","name":"Port Charlotte"},
+    {"@type":"City","name":"Punta Gorda"},
+    {"@type":"City","name":"North Port"}
+  ],
+  "aggregateRating":{
+    "@type":"AggregateRating",
+    "ratingValue":"5.0",
+    "reviewCount":"15",
+    "bestRating":"5"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var d=document.documentElement;
+  d.classList.add('js');
+
+  var els=[].slice.call(document.querySelectorAll('.reveal'));
+  if(!('IntersectionObserver' in window)){
+    els.forEach(function(el){el.classList.add('in');});
+    return;
+  }
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  },{threshold:0, rootMargin:'0px 0px 12% 0px'});
+  els.forEach(function(el){io.observe(el);});
+
+  function sweep(){
+    var h=window.innerHeight;
+    els.forEach(function(el){
+      if(el.classList.contains('in')) return;
+      var r=el.getBoundingClientRect();
+      if(r.top < h*0.96 && r.bottom > 0){ el.classList.add('in'); io.unobserve(el); }
+    });
+  }
+  window.addEventListener('load',sweep);
+  window.addEventListener('scroll',function(){
+    clearTimeout(window.__sw); window.__sw=setTimeout(sweep,120);
+  },{passive:true});
+  setTimeout(sweep,700);
+})();
+</script>
+
+</body>
+</html>
